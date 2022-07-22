@@ -1,1 +1,3 @@
-Welcome to the Practice-git-github wiki!
+## 깃과 깃허브의 사용법, 그리고 관련 내용들을 정리하는 위키페이지
+#### [22.07.22]
+기본 리눅스 커맨드

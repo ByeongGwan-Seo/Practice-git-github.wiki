@@ -3,4 +3,4 @@
 [기본 리눅스 커맨드](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/기본-리눅스-커맨드)   
 #### [22.07.25]
 [깃 커맨드]   
-[스테이지와 커밋]
+[스테이지와 커밋](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/스테이지와-커밋)

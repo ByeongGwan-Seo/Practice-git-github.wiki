@@ -6,5 +6,5 @@
 [스테이지와 커밋](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/스테이지와-커밋)   
 [tracked와 untracked, unmodified, modified와 staged 상태](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/tracked와-untracked,-unmodified,-modified와-staged-상태)   
 #### [22.07.26]   
-[브랜치의 개념]   
+[브랜치의 개념](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/브랜치의-개념)   
 [깃 브랜치 커맨드]   

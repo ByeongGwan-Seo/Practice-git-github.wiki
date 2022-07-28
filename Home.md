@@ -12,4 +12,4 @@
 
 #### [22.07.28]
 [브랜치 병합(머지) & 리베이스](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/브랜치-병합(머지)-&-리베이스)   
-[브랜치 관리하기]()
+[브랜치 관리하기](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/브랜치-관리하기)

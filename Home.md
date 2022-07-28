@@ -9,3 +9,6 @@
 [브랜치의 개념](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/브랜치의-개념)   
 [브랜치 기본](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/브랜치-기본)   
 [브랜치 병합(머지) - 1](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/브랜치-병합(머지)---1)
+
+#### [22.07.28]
+[브랜치 병합(머지) & 리베이스]

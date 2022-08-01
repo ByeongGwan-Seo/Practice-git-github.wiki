@@ -16,4 +16,4 @@
 
 #### [22.08.01]   
 [리모트 리포지토리 기본](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/리모트-리포지토리-기본)   
-[깃허브 협업]()
+[깃허브 협업 1](https://github.com/ByeongGwan-Seo/Practice-git-github/wiki/깃허브-협업---1)
